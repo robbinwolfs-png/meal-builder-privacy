@@ -87,10 +87,10 @@
 <body>
 <main>
   <h1>Privacy Policy for Meal Builder</h1>
-  <p class="updated">Last updated: September 23, 2026</p>
+  <p class="updated">Last updated: December 5, 2026</p>
 
   <div class="highlight">
-    <p><strong>The short version:</strong> Meal Builder keeps everything on your own phone. There is no account, no server, and no way for us or anyone else to see, collect, or store your data. Nothing is tracked.</p>
+    <p><strong>The short version:</strong> Meal Builder keeps everything on your own phone. There is no account and no server of ours, and the app never sends your data to us. The only connections it makes are to Google Play (for the Pro subscription and the optional rating prompt) and to any recipe website you choose to import a recipe from. Nothing is tracked.</p>
   </div>
 
   <h2>Who this policy covers</h2>
@@ -99,27 +99,46 @@
   <h2>Your data stays on your device</h2>
   <p>Meal Builder does not have a server, a database, or any backend of its own. Everything you enter or generate in the app, including:</p>
   <ul>
-    <li>Saved recipes and your ratings of them</li>
+    <li>Saved recipes, with your ratings, notes and how often you cooked them</li>
     <li>Your weekly meal plan and cooking history</li>
-    <li>Your fridge or pantry contents</li>
-    <li>Dietary restrictions and allergy rules you set</li>
+    <li>Your fridge, pantry and leftovers, including any expiry dates you set</li>
+    <li>Your shopping list</li>
+    <li>Dietary rules, allergens, diet styles, and the ingredients you marked as liked or disliked</li>
+    <li>Your household size (a count of adults, teens, children and toddlers, never names)</li>
     <li>Custom ingredients you add and any ingredient renaming you set up</li>
-    <li>App preferences such as language, theme, and notification settings</li>
+    <li>The kitchen equipment and tools you say you own</li>
+    <li>App preferences such as language, country, units, theme, and notification settings</li>
     <li>Your subscription status</li>
   </ul>
   <p>is stored only in local storage on your own device. We never receive it, never see it, and have no way to access, recover, or restore it. If you uninstall the app or clear its data in Android's app settings, this information is gone, because it only ever existed on your phone.</p>
 
+  <h2>Backups</h2>
+  <p>Two kinds of backup can exist, and both are under your control:</p>
+  <ul>
+    <li><strong>Android's own backup.</strong> If you have Android's backup to your Google account switched on for your device, Android may include Meal Builder's local data in that backup, the same way it does for other apps. That copy lives in your Google account under Google's terms and privacy policy. We have no access to it.</li>
+    <li><strong>The in-app backup file.</strong> Settings offers Export, which writes a single file (<code>meal-builder-backup.json</code>) and hands it to Android's share sheet, so you decide where it goes: a cloud drive, an email to yourself, another phone. It contains your saved recipes and ratings, cooking history, custom and renamed ingredients, pantry and household items, dietary rules, kitchen equipment, dish shape settings, language and notification settings. It does not contain your subscription status, your weekly plan or your shopping list. Import reads such a file back and replaces the data currently in the app.</li>
+  </ul>
+
   <h2>Camera and photos</h2>
-  <p>Meal Builder can use your camera or photo library for one optional feature: scanning a photo of a recipe to fill in a new recipe automatically. This scanning happens entirely on your device, using Google's on-device ML Kit text recognition. Photos you use for this feature are processed on your device only. They are never uploaded, transmitted, or sent to us or to any third party.</p>
+  <p>Meal Builder can use your camera or photo library for one optional feature: scanning a photo of a recipe to fill in a new recipe automatically. This scanning happens entirely on your device, using Google's on-device ML Kit text recognition. Photos you use for this feature are processed on your device only. They are never uploaded, transmitted, or sent to us or to any third party. The app asks for camera or photo permission only when you tap the photo option, and you can revoke that permission at any time in Android's app settings. In a few app languages the photo option is not offered because recognition quality is not good enough there.</p>
+
+  <h2>Importing a recipe from a web link</h2>
+  <p>If you paste a link to a recipe page, the app downloads that page directly from your device, the same way a browser would, and reads the recipe out of it. That website therefore sees a normal web request from your device (your IP address and a standard browser identifier), exactly as it would if you opened the page yourself. The request does not go through us, we do not see which links you import, and nothing is fetched unless you paste a link.</p>
 
   <h2>Notifications</h2>
-  <p>Meal Builder can send you a small number of optional local reminders (a weekly plan reminder, a shopping list reminder, and a low-fridge nudge). These are scheduled directly on your device by the app itself. They are not push notifications from a server, and no notification service or token is used to send them.</p>
+  <p>Meal Builder can send you optional local reminders: a weekly plan reminder, a shopping list reminder, a reminder for tonight's dinner, a nudge when your fridge or pantry is running low, reminders for pantry items and leftovers that are about to expire, and a monthly reminder to make a backup. Each one can be switched off in Settings. They are scheduled directly on your device by the app itself. They are not push notifications from a server, and no notification service or token is used to send them.</p>
+
+  <h2>Sharing</h2>
+  <p>You can share a recipe or a shopping list, or copy it to the clipboard, through Android's standard share sheet. This only happens when you tap Share or Copy, and the app does not know or record where you send it.</p>
 
   <h2>Subscriptions and payments</h2>
-  <p>Meal Builder offers an optional paid subscription (Meal Builder Pro), handled entirely through Google Play's own billing system. We never see, collect, or store your payment details, card numbers, or billing address. Google Play processes the transaction and tells the app only whether your subscription is active, which is used to unlock Pro features on your device.</p>
+  <p>Meal Builder offers an optional paid subscription (Meal Builder Pro, monthly or annual, with a free trial), handled entirely through Google Play's own billing system. We never see, collect, or store your payment details, card numbers, or billing address. Google Play processes the transaction and tells the app only whether your subscription is active, which the app stores on your device to unlock Pro features. Google's privacy policy governs the purchase itself, and you manage or cancel the subscription in Google Play.</p>
+
+  <h2>Ratings and feedback</h2>
+  <p>After you have used the app for a while it may ask, once, whether you would like to rate it. That rating goes through Google Play's own review dialog, not through us. The feedback option opens your email app with a message addressed to us; nothing is sent unless you send it yourself.</p>
 
   <h2>No tracking, no analytics, no advertising</h2>
-  <p>Meal Builder does not use analytics services, advertising networks, crash reporting services, or any other third party tool that collects data about you or your device. There are no cookies, no device identifiers sent anywhere, and no behavioral tracking of any kind, because there is nothing in the app that could send that data anywhere.</p>
+  <p>Meal Builder does not use analytics services, advertising networks, crash reporting services, or any other third party tool that collects data about you or your device. There are no cookies, no device identifiers sent anywhere, and no behavioral tracking of any kind. Apart from Google Play billing, Google Play's review dialog, and the recipe pages you choose to import, the app makes no network connections at all.</p>
 
   <h2>Data sharing</h2>
   <p>We do not share, sell, rent, or disclose your data to any third party, for the simple reason that we never receive any of it in the first place. There is nothing to share.</p>
